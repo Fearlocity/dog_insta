@@ -1,0 +1,48 @@
+
+/* Class = "UITabBarItem"; title = "Dogs"; ObjectID = "5GL-cn-dsH"; */
+"5GL-cn-dsH.title" = "Chiens";
+
+/* Class = "UIButton"; configuration.title = "Save"; ObjectID = "9oi-Wb-9pe"; */
+"9oi-Wb-9pe.configuration.title" = "Enregistrer";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "9oi-Wb-9pe"; */
+"9oi-Wb-9pe.normalTitle" = "Bouton";
+
+/* Class = "UILabel"; text = "DogMedia"; ObjectID = "BdG-sg-ujK"; */
+"BdG-sg-ujK.text" = "ChienMédia";
+
+/* Class = "UIButton"; configuration.title = "Register"; ObjectID = "Bx1-al-RXv"; */
+"Bx1-al-RXv.configuration.title" = "S'inscrire";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Bx1-al-RXv"; */
+"Bx1-al-RXv.normalTitle" = "Bouton";
+
+/* Class = "UITextField"; placeholder = "Enter favorite breed"; ObjectID = "JMY-bF-eRa"; */
+"JMY-bF-eRa.placeholder" = "Entrez la race préférée";
+
+/* Class = "UITabBarItem"; title = "Saved"; ObjectID = "SUV-42-6AM"; */
+"SUV-42-6AM.title" = "Enregistré";
+
+/* Class = "UITextField"; placeholder = "Enter your name"; ObjectID = "WPF-Y3-O1A"; */
+"WPF-Y3-O1A.placeholder" = "Entrez votre nom";
+
+/* Class = "UILabel"; text = "You have saved"; ObjectID = "YjK-dW-tNN"; */
+"YjK-dW-tNN.text" = "Vous avez enregistré";
+
+/* Class = "UIButton"; configuration.title = "Submit"; ObjectID = "Ynd-jU-oWb"; */
+"Ynd-jU-oWb.configuration.title" = "Soumettre";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Ynd-jU-oWb"; */
+"Ynd-jU-oWb.normalTitle" = "Bouton";
+
+/* Class = "UITabBarItem"; title = "Account"; ObjectID = "b5X-T9-U38"; */
+"b5X-T9-U38.title" = "Compte";
+
+/* Class = "UIButton"; configuration.title = "Log in"; ObjectID = "jUA-v9-jxp"; */
+"jUA-v9-jxp.configuration.title" = "Connexion";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "jUA-v9-jxp"; */
+"jUA-v9-jxp.normalTitle" = "Bouton";
+
+/* Class = "UITextField"; placeholder = "Enter your age"; ObjectID = "nqZ-9b-6t0"; */
+"nqZ-9b-6t0.placeholder" = "Entrez votre âge";

@@ -1,0 +1,48 @@
+
+/* Class = "UITabBarItem"; title = "Dogs"; ObjectID = "5GL-cn-dsH"; */
+"5GL-cn-dsH.title" = "Dogs";
+
+/* Class = "UIButton"; configuration.title = "Save"; ObjectID = "9oi-Wb-9pe"; */
+"9oi-Wb-9pe.configuration.title" = "Save";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "9oi-Wb-9pe"; */
+"9oi-Wb-9pe.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "DogMedia"; ObjectID = "BdG-sg-ujK"; */
+"BdG-sg-ujK.text" = "DogMedia";
+
+/* Class = "UIButton"; configuration.title = "Register"; ObjectID = "Bx1-al-RXv"; */
+"Bx1-al-RXv.configuration.title" = "Register";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Bx1-al-RXv"; */
+"Bx1-al-RXv.normalTitle" = "Button";
+
+/* Class = "UITextField"; placeholder = "Enter favorite breed"; ObjectID = "JMY-bF-eRa"; */
+"JMY-bF-eRa.placeholder" = "Enter favorite breed";
+
+/* Class = "UITabBarItem"; title = "Saved"; ObjectID = "SUV-42-6AM"; */
+"SUV-42-6AM.title" = "Saved";
+
+/* Class = "UITextField"; placeholder = "Enter your name"; ObjectID = "WPF-Y3-O1A"; */
+"WPF-Y3-O1A.placeholder" = "Enter your name";
+
+/* Class = "UILabel"; text = "You have saved"; ObjectID = "YjK-dW-tNN"; */
+"YjK-dW-tNN.text" = "You have saved";
+
+/* Class = "UIButton"; configuration.title = "Submit"; ObjectID = "Ynd-jU-oWb"; */
+"Ynd-jU-oWb.configuration.title" = "Submit";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Ynd-jU-oWb"; */
+"Ynd-jU-oWb.normalTitle" = "Button";
+
+/* Class = "UITabBarItem"; title = "Account"; ObjectID = "b5X-T9-U38"; */
+"b5X-T9-U38.title" = "Account";
+
+/* Class = "UIButton"; configuration.title = "Log in"; ObjectID = "jUA-v9-jxp"; */
+"jUA-v9-jxp.configuration.title" = "Log in";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "jUA-v9-jxp"; */
+"jUA-v9-jxp.normalTitle" = "Button";
+
+/* Class = "UITextField"; placeholder = "Enter your age"; ObjectID = "nqZ-9b-6t0"; */
+"nqZ-9b-6t0.placeholder" = "Enter your age";
